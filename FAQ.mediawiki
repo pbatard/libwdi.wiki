@@ -13,6 +13,14 @@ In this example, let's say I inadvertently let Zadig install a driver for an USB
 # Select ''Uninstall'' and on the dialog box that appears, '''make sure to check the box that says "''Delete the driver software for this device''"''' then click OK.<br/>[[images/uninstall_02.png|none|frame|Uninstall dialog]]
 # Once the uninstallation is complete, unplug and replug your device. The original system driver should now be reinstalled.</br> In our case, we would see the Flash Drive reappearing under the ''Disk drives'' category, which is what we want.<br/>[[images/uninstall_03.png|none|frame|Restored device]]
 
+'''Alternatively, you can try this other approach:'''
+
+# Open Device Manager
+# In device manager, right click and select ''Update drivers'':<br/>[[images/uninstall_alt_01.png|none|frame|Uninstall dialog]]
+# Select ''Browse my computer for drivers'':<br/>[[images/uninstall_alt_02.png|none|frame|Uninstall dialog]]
+# Select ''Let me pick from list of available drivers on my computer'':<br/>[[images/uninstall_alt_03.png|none|frame|Uninstall dialog]]
+# Hopefully, you should then see and be able to select the original/native driver for the device (in this case ''MTP USB Device'' but this '''will''' be different accordingt to your device) and doing so should restore the original device behaviour:<br/>[[images/uninstall_alt_04.png|none|frame|Uninstall dialog]]
+
 = Installing and Compiling libwdi =
 
 == Where can I get binary snapshots of libwdi? ==
